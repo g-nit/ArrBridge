@@ -1,5 +1,16 @@
 # ArrBridge: IMDb → Radarr / Sonarr Chrome Extension
 
+[![Latest release](https://img.shields.io/github/v/release/g-nit/ArrBridge?label=release&color=f0a500)](https://github.com/g-nit/ArrBridge/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/g-nit/ArrBridge/total?label=downloads&color=blue)](https://github.com/g-nit/ArrBridge/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4?logo=googlechrome&logoColor=white)
+![Chrome extension](https://img.shields.io/badge/Chrome-Extension-4285F4?logo=googlechrome&logoColor=white)
+![Radarr](https://img.shields.io/badge/Radarr-FFC230?logo=radarr&logoColor=black)
+![Sonarr](https://img.shields.io/badge/Sonarr-35C5F4?logo=sonarr&logoColor=black)
+![TMDB](https://img.shields.io/badge/TMDB-01B4E4?logo=themoviedatabase&logoColor=white)
+[![GitHub stars](https://img.shields.io/github/stars/g-nit/ArrBridge?style=flat&color=yellow)](https://github.com/g-nit/ArrBridge/stargazers)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-gnit-FFDD00?logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/gnit)
+
 A lightweight, local-first Chrome extension that integrates directly into your browser's **Side Panel** to seamlessly bridge the gap between browsing **IMDb** and managing your media libraries in **Radarr** and **Sonarr**.
 
 ---
